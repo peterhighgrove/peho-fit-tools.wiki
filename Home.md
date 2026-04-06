@@ -12,9 +12,9 @@ Short form: `fit-wkt-2.30.jar `<BR>
 * [Build jars](https://github.com/peterhighgrove/peho-fit-tools/wiki/collect%E2%80%90jars), increase version no, shorten jar name and collect the jars to specific folders.<BR>
 `collect-jars.sh <new version no>`
 ## Scripts to run regression tests on indoor workout files after they are built
-* [Regression test of indoor workout](https://github.com/peterhighgrove/peho-fit-tools/wiki/Regression-test-of-indoor-workout-files) files<BR>
+* [Regression test of indoor workout files](https://github.com/peterhighgrove/peho-fit-tools/wiki/Regression-test-of-indoor-workout-files)<BR>
 `regr-wkt.sh [all|s|ski|t|tread|e|ellipt] [<version>|--version <version>] --jar <path> --bless --debug --help|-h`
-* Regression test of fixing GPS outdoor files<BR>
+* [Regression test of fixing GPS outdoor files](https://github.com/peterhighgrove/peho-fit-tools/wiki/Regression-test-of-fixing-GPS-outdoor-files)<BR>
 `regr-gps.sh [<version>|--version <version>] --jar <path> --cases-dir <path>  --bless --debug --help|-h`
 ## Scripts to analyzing files
 * Analyzing workout laps over many files grouped by activity<BR>
