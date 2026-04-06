@@ -2,9 +2,11 @@
 
 ## Main modules
 * [Indoor training analyzing](https://github.com/peterhighgrove/peho-fit-tools/wiki/Indoor-training) with merging of developer data and extra file data into Garmin Native fields. Also analyzes workout data by printing active and rest laps to console and into log file.<BR>
-`fit-wkt-merge-analyze-2.30.jar`, `fit-wkt-2.30.jar `
-* [Fixing GPS files](https://github.com/peterhighgrove/peho-fit-tools/wiki/Fixing-GPS) for common mistakes during longer activities, like forgetting to stop activity when paused or forgetting to start activity after pause.
-* [Renaming fit files](https://github.com/peterhighgrove/peho-fit-tools/wiki/Renaming-fit) based on fit file meta data to something like "2026-03-14-16-02-00-XC Classic Ski-9.4km-36.20min-garmin-e2pro-v26.04-renamed.fit".
+`fit-wkt-2.30.jar`<BR>
+Module and long-form name`fit-wkt-merge-analyze-2.30.jar`, 
+* [Fixing GPS files](https://github.com/peterhighgrove/peho-fit-tools/wiki/Fixing-GPS) for common mistakes during longer activities, like forgetting to stop activity when paused or forgetting to start activity after pause.<BR>
+``
+* [Renaming fit files](https://github.com/peterhighgrove/peho-fit-tools/wiki/Renaming-fit) based on fit file meta data to something like "2026-03-14-16-02-00-XC Classic Ski-9.4km-36.20min-garmin-e2pro-v26.04-renamed.fit".<BR>
 
 ## Script to streamline building
 * [Build jars](https://github.com/peterhighgrove/peho-fit-tools/wiki/collect%E2%80%90jars), increase version no, shorten jar name and collect the jars to specific folders.<BR>
