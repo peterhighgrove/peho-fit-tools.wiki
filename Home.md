@@ -13,9 +13,9 @@ Module and long-form name: `fit-wkt-merge-analyze-2.30.jar`
 `collect-jars.sh <new version no>`
 ## Scripts to run regression tests on indoor workout files after they are built
 * Regression test of indoor workout files<BR>
-`regr-wkt.sh [all|s|ski|t|tread|e|ellipt] <version no>`
+`regr-wkt.sh [all|s|ski|t|tread|e|ellipt] [<version>|--version <version>] --jar <path> --bless --debug --help|-h`
 * Regression test of fixing GPS outdoor files<BR>
-`regr-gps.sh <version no>`
+`regr-gps.sh [<version>|--version <version>] --jar <path> --bless --debug --help|-h`
 ## Scripts to analyzing files
 * Analyzing workout laps over many files grouped by activity<BR>
 `collect-laps.sh searchString <folder>`
