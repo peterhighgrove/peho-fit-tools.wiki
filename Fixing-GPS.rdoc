@@ -1,5 +1,6 @@
 
 Example
+java -jar ./jars/fit-fix-2.30.jar "Bydalen"
 java -jar jars/fit-fix-2.27.jar "Bruksvallarna-Andersborg+ ToR" 8 "2026-03-09-10-40-18-XC Classic Ski-17.1km-1.37.38h-garmin-e2pro-v26.03-renamed.zip"
 
   Primary path tried : (empty)
