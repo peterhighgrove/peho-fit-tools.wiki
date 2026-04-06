@@ -1,0 +1,17 @@
+
+Usage: ./regr-gps.sh [options]
+
+Options:
+    --version <ver>      Use jar at ./jars/fit-fix-<ver>.jar
+    --jar <path>         Use explicit jar path
+    --cases-dir <path>   Regression cases directory (default: ./regression/gps)
+    --bless              Create/update master.fit from current output
+  -h, --help           Show this help
+
+Case requirements per folder:
+  input.fit OR input.zip
+        master.fit (required unless --bless)
+        master-after.txt (required unless --bless)
+        master-log.txt (required unless --bless)
+  inputs.txt
+  conf.txt (optional)
