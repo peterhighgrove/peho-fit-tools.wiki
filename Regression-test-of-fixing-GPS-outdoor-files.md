@@ -17,7 +17,7 @@ Case requirements per folder:
 * conf.txt (optional)  
   If omitted, add correct values after 'save' command    
 
-To create a test case for existing files:
+To create a test case from existing files:
 1. Copy existing source.zip, *-log.txt, *-after.txt and *mergedJava.fit to case folder in regression folder.
 2. Rename to input.zip, master-log.txt, master-after.txt, master.fit
 3. Update inputs.txt with commands  
