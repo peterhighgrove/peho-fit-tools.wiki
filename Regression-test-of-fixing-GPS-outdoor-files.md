@@ -15,7 +15,13 @@ Case requirements per folder:
 * master-log.txt (required unless --bless)  
 * inputs.txt  
 * conf.txt (optional)  
+  If omitted, add correct values after 'save' command    
 
 To create a test case for existing files:
 1. Copy existing source.zip, *-log.txt, *-after.txt and *mergedJava.fit to case folder in regression folder.
 2. Rename to input.zip, master-log.txt, master-after.txt, master.fit
+3. Update inputs.txt with commands  
+   If empty row, enter is pressed.  
+   Remember to fill in all keystrokes, also y, n or enter  
+4. Goto folder cd ../dev/peho-fit-tools/
+5. Run ./regr-gps.sh --version 2.30
