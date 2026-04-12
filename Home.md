@@ -19,5 +19,5 @@ Short form: `fit-wkt-2.30.jar `<BR>
 ## Scripts to analyzing files
 * Analyzing workout laps over many files grouped by activity<BR>
 `collect-laps.sh searchString <folder>`
-* Analyzing workout laps over many files grouped by lap no<BR>
+* [Analyzing workout laps](https://github.com/peterhighgrove/peho-fit-tools/wiki/Analyzing-workout-laps) over many files grouped by lap no<BR>
 `collect-laps-grouped.sh searchString <folder>`
