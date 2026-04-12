@@ -17,7 +17,7 @@ Short form: `fit-wkt-2.30.jar `<BR>
 * [Regression test of fixing GPS outdoor files](https://github.com/peterhighgrove/peho-fit-tools/wiki/Regression-test-of-fixing-GPS-outdoor-files)<BR>
 `regr-gps.sh [<version>|--version <version>] --jar <path> --cases-dir <path>  --bless --debug --help|-h`
 ## Scripts to analyzing files
-* Analyzing workout laps over many files grouped by activity<BR>
+* [Analyzing workout laps](https://github.com/peterhighgrove/peho-fit-tools/wiki/Analyzing-workout-laps) over many files grouped by activity<BR>
 `collect-laps.sh searchString <folder>`
 * [Analyzing workout laps](https://github.com/peterhighgrove/peho-fit-tools/wiki/Analyzing-workout-laps) over many files grouped by lap no<BR>
 `collect-laps-grouped.sh searchString <folder>`
