@@ -11,6 +11,9 @@ If it does not contain wildcards, it behaves as a normal substring match (also a
 
 
 ***
+*Example command*
+../dev/peho-fit-tools/collect-laps.sh "4-3-2-1" "../Nextcloud/ActivityFiles/Peter activities/2026q1"
+
 *Example output*
 
 2026-03-26-18-21-15-Elliptical-4-3-2-1-1-2-3-4min-8.7km-43.04min-Friskis Orminge-garmin-e2pro-v26.04-merged2min-laps.txt --- Peter activities
