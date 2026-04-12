@@ -1,0 +1,61 @@
+
+
+You can use wildcard filters in the first argument, for example:
+* *master-laps.txt  
+* *elliptical*  
+* ????-laps.txt  
+
+Behavior is:  
+If the filter contains wildcard characters (*, ?, [), it is treated as a glob pattern against the filename.  
+If it does not contain wildcards, it behaves as a normal substring match (also against filename).  
+
+
+***
+*Example output*
+
+2026-03-26-18-21-15-Elliptical-4-3-2-1-1-2-3-4min-8.7km-43.04min-Friskis Orminge-garmin-e2pro-v26.04-merged2min-laps.txt --- Peter activities
+=============================================================================================================================================
+---- ACTIVE LAPS ----
+Lap2 lv8 HRmin81>st120+12->max132 end130 4min 79spm 4:30min/km 13.3km/h 0.9km step281cm
+Lap4 lv9 HRmin124>st123+12->max136 end134 3min 78spm 4:33min/km 13.2km/h 0.7km step282cm
+Lap6 lv9 HRmin128>st128+8->max136 end135 2min 77spm 4:33min/km 13.2km/h 0.4km step285cm
+Lap8 lv9 HRmin127>st127+6->max133 end133 1min 80spm 4:21min/km 13.8km/h 0.2km step287cm
+Lap10 lv10 HRmin132>st134+7->max139 end139 1min 79spm 4:21min/km 13.8km/h 0.2km step291cm
+Lap12 lv9 HRmin136>st135+2->max138 end138 2min 78spm 4:27min/km 13.5km/h 0.5km step288cm
+Lap14 lv9 HRmin130>st130+11->max141 end139 3min 79spm 4:25min/km 13.6km/h 0.7km step286cm
+Lap16 lv9 HRmin130>st130+11->max141 end139 4min 77spm 4:33min/km 13.2km/h 0.9km step285cm
+avgCad: 78spm, avgPace: 4:29min/km, avgSp: 13.4km/h, sumDist: 4.5km
+---- REST LAPS ----
+Lap3 lv7 HRst130>max131-7->min124 end124 2min 74spm 5:08min/km 11.7km/h 0.4km step263cm
+Lap5 lv7 HRst134>max134-6->min128 end128 1:30min 73spm 5:00min/km 12.0km/h 0.3km step273cm
+Lap7 lv7 HRst136>max136-9->min127 end127 1min 68spm 5:33min/km 10.8km/h 0.2km step264cm
+Lap9 lv7 HRst133>max135-3->min132 end134 0:30min 69spm 5:33min/km 10.8km/h 0.1km step260cm
+Lap11 lv7 HRst139>max139-3->min136 end136 0:30min 64spm 5:33min/km 10.8km/h 0.1km step281cm
+Lap13 lv7 HRst138>max139-9->min130 end130 1min 68spm 5:33min/km 10.8km/h 0.2km step264cm
+Lap15 lv7 HRst140>max140-10->min130 end130 1:30min 65spm 5:46min/km 10.4km/h 0.3km step266cm
+avgCad: 70spm, avgPace: 5:22min/km, avgSp: 11.2km/h, sumDist: 1.5km
+
+2026-03-22-17-47-16-SkiErg-4-3-2-1-1-2-3-4min-10.3km-50.16min-Friskis Orminge-garmin-e2pro-v26.04-merged2min-laps.txt --- Peter activities
+==========================================================================================================================================
+---- ACTIVE LAPS ----
+Lap2 HRmin66>st118+8->max126 end123 4min 48spm 2:19min/500m 130W 0.9km df110 sl0.74
+Lap4 HRmin106>st111+26->max132 end131 3min 50spm 2:15min/500m 142W 0.7km df110 sl0.73
+Lap6 HRmin113>st117+25->max138 end138 2min 53spm 2:10min/500m 158W 0.5km df111 sl0.73
+Lap8 HRmin122>st125+15->max137 end137 1min 53spm 2:08min/500m 172W 0.2km df111 sl0.78
+Lap10 HRmin131>st132+9->max140 end140 1min 54spm 2:03min/500m 175W 0.2km df111 sl0.78
+Lap12 HRmin134>st134+7->max141 end141 2min 52spm 2:11min/500m 154W 0.5km df110 sl0.74
+Lap14 HRmin124>st125+18->max142 end141 3min 52spm 2:14min/500m 144W 0.7km df110 sl0.71
+Lap16 HRmin122>st122+13->max135 end135 4min 52spm 2:20min/500m 128W 0.9km df110 sl0.69
+avgCad: 51spm, avgPace: 2:15min/500m, avgPow: 143W, sumDist: 4.5km
+---- REST LAPS ----
+Lap3 HRst123>max123-17->min106 end111 2min 44spm 2:39min/500m 90W 0.4km
+Lap5 HRst131>max131-18->min113 end116 1:30min 47spm 2:41min/500m 88W 0.3km
+Lap7 HRst138>max138-16->min122 end124 1min 46spm 2:35min/500m 92W 0.2km
+Lap9 HRst137>max137-6->min131 end131 0:30min 46spm 2:43min/500m 91W 0.1km
+Lap11 HRst140>max141-7->min134 end134 0:30min 47spm 2:52min/500m 87W 0.1km
+Lap13 HRst142>max142-18->min124 end125 1min 48spm 2:53min/500m 72W 0.2km
+Lap15 HRst141>max142-20->min122 end122 1:30min 49spm 2:47min/500m 79W 0.3km
+avgCad: 47spm, avgPace: 2:42min/500m, avgPow: 86W, sumDist: 1.5km
+
+
+
