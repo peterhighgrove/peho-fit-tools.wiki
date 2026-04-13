@@ -7,10 +7,23 @@ You can use wildcard filters in the first argument, for example:
 
 Behavior is:  
 If the filter contains wildcard characters (*, ?, [), it is treated as a glob pattern against the filename.  
-If it does not contain wildcards, it behaves as a normal substring match (also against filename).  
+If it does not contain wildcards, it behaves as a normal substring match (also against filename). 
+ 
+***
 
+Usage: ./collect-laps-grouped.sh [search-string] [folder]
+
+Arguments:
+  search-string   Optional text filter matched against the lap result file path.
+  folder          Optional folder to search. Defaults to the current directory.
+
+The script finds lap result files matching *laps*.txt, sorts them in reverse
+filename order, groups output as active-lapN/rest-lapN, suppresses the LapN
+prefix on each lap line, and writes to both console and a new output file in
+~/Downloads/lap-result/ (or ~/Download/lap-result/ when that is the local convention).
 
 ***
+
 *Example command*
 ../dev/peho-fit-tools/collect-laps.sh "4-3-2-1" "../Nextcloud/ActivityFiles/Peter activities/2026q1"
 
