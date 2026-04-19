@@ -1,0 +1,2 @@
+Ex:
+java -jar jars/fit-ren-2.31.jar zip . aaa
