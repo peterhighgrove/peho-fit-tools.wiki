@@ -24,4 +24,5 @@ To create a test case from existing files:
    If empty row, enter is pressed.  
    Remember to fill in all keystrokes, also y, n or enter  
 4. Goto folder cd ../dev/peho-fit-tools/
-5. Run ./regr-gps.sh --version 2.30
+5. Run ./regr-gps.sh --version 2.30  
+OR ../dev/peho-fit-tools/regr-gps.sh --version 2.31
